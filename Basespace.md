@@ -1,9 +1,9 @@
 1. Install basespace client. https://developer.basespace.illumina.com/docs/content/documentation/cli/cli-overview
-# Linux
+Linux
 $ wget "https://launch.basespace.illumina.com/CLI/latest/amd64-linux/bs" -O $HOME/bin/bs
-# Mac
+Mac
 $ wget "https://launch.basespace.illumina.com/CLI/latest/amd64-osx/bs" -O $HOME/bin/bs
-# Windows
+Windows
 $ wget "https://launch.basespace.illumina.com/CLI/latest/amd64-windows/bs.exe" -O bs.exe
 
 if in linux, change file permission
